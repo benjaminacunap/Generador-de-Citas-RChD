@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Citas RChD",
+  "description": "Una aplicación para generar citas académicas completas y abreviadas según las Normas Editoriales de la Revista Chilena de Derecho (Versión 2025).",
+  "requestFramePermissions": []
+}
